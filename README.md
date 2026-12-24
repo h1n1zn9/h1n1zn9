@@ -9,5 +9,5 @@
 
 
 <p>
-  <img src="./assets/gun.gif" width="64" /><img src="./assets/Bullet.gif" width="64" /><img src="./assets/Bullet.gif" width="64" /><img src="./assets/Bullet.gif" width="64" /><img src="./assets/power3067830678.gif" width="64" />
+  <img src="./assets/gun.gif" width="64" /><img src="./assets/Bullets.gif" width="64" /><img src="./assets/Bullets.gif" width="64" /><img src="./assets/Bullets.gif" width="64" /><img src="./assets/power3067830678.gif" width="64" />
 </p> 
