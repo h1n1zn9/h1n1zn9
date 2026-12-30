@@ -1,4 +1,4 @@
-<img align="right" src="./assets/avatar.gif" width="360" />
+<img align="right" src="./assets/avatar.gif" width="360" alt="h1n1zn9 頭像動畫" />
 
 ### 低能耗碳基模型
 
@@ -9,11 +9,11 @@
 
 
 <p>
-  <img src="./assets/claude_gun.gif" width="64" /><img src="./assets/Bullets.gif" width="64" /><img src="./assets/Bullets.gif" width="64" /><img src="./assets/Bullets.gif" width="64" /><img src="./assets/claude_power.gif" width="64" />
+  <img src="./assets/claude_gun.gif" width="64" alt="" /><img src="./assets/Bullets.gif" width="64" alt="" /><img src="./assets/Bullets.gif" width="64" alt="" /><img src="./assets/Bullets.gif" width="64" alt="" /><img src="./assets/claude_power.gif" width="64" alt="" />
 </p> 
 <p>
-  <img src="./assets/gpt_gun.gif" width="64" /><img src="./assets/Bullets.gif" width="64" /><img src="./assets/Bullets.gif" width="64" /><img src="./assets/Bullets.gif" width="64" /><img src="./assets/gpt_power.gif" width="64" />
+  <img src="./assets/gpt_gun.gif" width="64" alt="" /><img src="./assets/Bullets.gif" width="64" alt="" /><img src="./assets/Bullets.gif" width="64" alt="" /><img src="./assets/Bullets.gif" width="64" alt="" /><img src="./assets/gpt_power.gif" width="64" alt="" />
 </p> 
 <p>
-  <img src="./assets/gemini_gun.gif" width="64" /><img src="./assets/Bullets.gif" width="64" /><img src="./assets/Bullets.gif" width="64" /><img src="./assets/Bullets.gif" width="64" /><img src="./assets/gemini_power.gif" width="64" />
+  <img src="./assets/gemini_gun.gif" width="64" alt="" /><img src="./assets/Bullets.gif" width="64" alt="" /><img src="./assets/Bullets.gif" width="64" alt="" /><img src="./assets/Bullets.gif" width="64" alt="" /><img src="./assets/gemini_power.gif" width="64" alt="" />
 </p> 
